@@ -22,7 +22,7 @@ export async function updateGuest(formData) {
   const [nationality, countryFlag] = formData.get('nationality').split('%')
 
   if (!/^[a-zA-Z0-9]{6,12}$/.test(nationalID))
-    throw new Error('National ID must alphanumeric and 6 to 12 charactors long')
+    throw new Error('National ID must alphanumeric and 6 to 12 characters long')
 
   const updateData = { nationality, countryFlag, nationalID }
 
